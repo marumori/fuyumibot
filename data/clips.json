@@ -920,7 +920,7 @@
  {
   "broadcast_date": "2010-04-02",
   "date_source": "title",
-  "hidden": false,
+  "hidden": true,
   "id": "2010-04-02-marunouchi-sadistic-707b5e",
   "performers": [
    "坂本冬美",
@@ -940,7 +940,7 @@
     "url": "https://x.com/jounotakeuchi/status/1884970263718273097"
    },
    {
-    "alive": true,
+    "alive": false,
     "has_video": true,
     "id": "1972360217531986353",
     "platform": "x",
@@ -948,7 +948,9 @@
     "url": "https://x.com/jounotakeuchi/status/1972360217531986353"
    }
   ],
-  "tags": [],
+  "tags": [
+   "auto_hidden"
+  ],
   "title_raw": "丸ノ内サディスティック 坂本冬美＆JUJU 20100402",
   "verified": null
  },
@@ -984,7 +986,7 @@
  {
   "broadcast_date": "2010-12-04",
   "date_source": "title",
-  "hidden": false,
+  "hidden": true,
   "id": "2010-12-04-mata-kimi-ni-koishiteru-c3738b",
   "performers": [
    "ビリー・バンバン",
@@ -997,7 +999,7 @@
   ],
   "sources": [
    {
-    "alive": true,
+    "alive": false,
     "has_video": true,
     "id": "1970781700050571306",
     "platform": "x",
@@ -1005,7 +1007,9 @@
     "url": "https://x.com/jounotakeuchi/status/1970781700050571306"
    }
   ],
-  "tags": [],
+  "tags": [
+   "auto_hidden"
+  ],
   "title_raw": "また君に恋してる ビリー・バンバン＆坂本冬美＆倉木麻衣 20101204",
   "verified": null
  },
@@ -3062,7 +3066,7 @@
   "songs": [],
   "sources": [
    {
-    "alive": true,
+    "alive": false,
     "has_video": false,
     "id": "1498838977394003970",
     "platform": "x",
@@ -4192,14 +4196,14 @@
  {
   "broadcast_date": "2022-12-19",
   "date_source": "title",
-  "hidden": false,
+  "hidden": true,
   "id": "2022-12-19-talk-9fbe1a",
   "performers": [],
   "program": "よーいドン",
   "songs": [],
   "sources": [
    {
-    "alive": true,
+    "alive": false,
     "has_video": true,
     "id": "1610678566865506304",
     "platform": "x",
@@ -4207,7 +4211,9 @@
     "url": "https://x.com/jounotakeuchi/status/1610678566865506304"
    }
   ],
-  "tags": [],
+  "tags": [
+   "auto_hidden"
+  ],
   "title_raw": "[よーいドン] （無曲名） 20221219",
   "verified": {
    "broadcaster": "関西テレビ",
@@ -4515,14 +4521,14 @@
  {
   "broadcast_date": "2023-01-08",
   "date_source": "post_time",
-  "hidden": false,
+  "hidden": true,
   "id": "2023-01-08-talk-47ffab",
   "performers": [],
   "program": null,
   "songs": [],
   "sources": [
    {
-    "alive": true,
+    "alive": false,
     "has_video": true,
     "id": "1611853359933423617",
     "platform": "x",
@@ -4530,7 +4536,9 @@
     "url": "https://x.com/jounotakeuchi/status/1611853359933423617"
    }
   ],
-  "tags": [],
+  "tags": [
+   "auto_hidden"
+  ],
   "title_raw": "（無曲名） 20230107",
   "verified": null
  },

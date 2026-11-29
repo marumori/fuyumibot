@@ -41,7 +41,8 @@
    "tv:2024",
    "tv:2025",
    "tv:2026"
-  ]
+  ],
+  "liveness": 300
  },
  "sources": {
   "bilibili": {
