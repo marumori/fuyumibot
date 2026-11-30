@@ -48,57 +48,57 @@
   "bilibili": {
    "consecutive_failures": 0,
    "last_error": "2026-11-27 11:37 SourceError: bilibili http 412",
-   "last_ok": "2026-11-29 10:00"
+   "last_ok": "2026-11-30 10:46"
   },
   "fc_bk_tv": {
    "consecutive_failures": 0,
    "last_error": null,
-   "last_ok": "2026-11-29 10:00"
+   "last_ok": "2026-11-30 10:46"
   },
   "fc_letters": {
    "consecutive_failures": 0,
    "last_error": null,
-   "last_ok": "2026-11-29 10:00"
+   "last_ok": "2026-11-30 10:46"
   },
   "fc_schedule": {
    "consecutive_failures": 0,
    "last_error": "2026-11-26 11:36 RetryError: HTTPSConnectionPool(host='fuyumi-fc.com', port=443): Max retries exceeded with url: /schedule/index.php (Caused by ResponseError('too many 500 error responses'))",
-   "last_ok": "2026-11-29 10:00"
+   "last_ok": "2026-11-30 10:46"
   },
   "flash": {
    "consecutive_failures": 0,
    "last_error": null,
-   "last_ok": "2026-11-29 10:00"
+   "last_ok": "2026-11-30 10:46"
   },
   "forum": {
    "consecutive_failures": 0,
    "last_error": null,
-   "last_ok": "2026-11-29 10:01"
+   "last_ok": "2026-11-30 10:47"
   },
   "sheet_add": {
    "consecutive_failures": 0,
    "last_error": null,
-   "last_ok": "2026-11-29 10:00"
+   "last_ok": "2026-11-30 10:46"
   },
   "sheet_links": {
    "consecutive_failures": 0,
    "last_error": null,
-   "last_ok": "2026-11-29 10:00"
+   "last_ok": "2026-11-30 10:46"
   },
   "sheet_pick": {
    "consecutive_failures": 0,
    "last_error": null,
-   "last_ok": "2026-11-29 10:01"
+   "last_ok": "2026-11-30 10:48"
   },
   "sheet_review": {
    "consecutive_failures": 0,
    "last_error": null,
-   "last_ok": "2026-11-29 10:00"
+   "last_ok": "2026-11-30 10:46"
   },
   "youtube": {
    "consecutive_failures": 0,
    "last_error": null,
-   "last_ok": "2026-11-29 10:00"
+   "last_ok": "2026-11-30 10:46"
   }
  }
 }
