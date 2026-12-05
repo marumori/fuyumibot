@@ -1095,7 +1095,16 @@
  {
   "date": "2023-06-10",
   "issue": "週刊FLASH 2023年6月20日号",
-  "mentions": null,
+  "mentions": {
+   "people": [],
+   "programs": [],
+   "songs": [
+    "sannenme-no-uwaki",
+    "yozakura-oshichi",
+    "mata-kimi-ni-koishiteru",
+    "buddha-no-you-ni"
+   ]
+  },
   "people": [
    "横山剣",
    "演歌"
@@ -1106,7 +1115,22 @@
  {
   "date": "2023-06-17",
   "issue": "週刊FLASH 2023年6月27日号",
-  "mentions": null,
+  "mentions": {
+   "people": [
+    "都はるみ",
+    "藤あや子",
+    "石川さゆり"
+   ],
+   "programs": [],
+   "songs": [
+    "suki-ni-natta-hito",
+    "kita-no-yado-kara",
+    "naniwa-koishigure",
+    "yozakura-oshichi",
+    "mata-kimi-ni-koishiteru",
+    "buddha-no-you-ni"
+   ]
+  },
   "people": [
    "コンサート",
    "スナック",
@@ -1118,7 +1142,18 @@
  {
   "date": "2023-06-24",
   "issue": "週刊FLASH 2023年7月4日号",
-  "mentions": null,
+  "mentions": {
+   "people": [
+    "大竹しのぶ"
+   ],
+   "programs": [],
+   "songs": [
+    "kaze-ni-tatsu",
+    "yozakura-oshichi",
+    "mata-kimi-ni-koishiteru",
+    "buddha-no-you-ni"
+   ]
+  },
   "people": [
    "水前寺清子"
   ],
@@ -1128,7 +1163,17 @@
  {
   "date": "2023-07-01",
   "issue": "週刊FLASH 2023年7月11日号",
-  "mentions": null,
+  "mentions": {
+   "people": [
+    "八代亜紀"
+   ],
+   "programs": [],
+   "songs": [
+    "yozakura-oshichi",
+    "mata-kimi-ni-koishiteru",
+    "buddha-no-you-ni"
+   ]
+  },
   "people": [
    "UFO",
    "八代亜紀"
@@ -1139,7 +1184,20 @@
  {
   "date": "2023-07-08",
   "issue": "週刊FLASH 2023年7月18日号",
-  "mentions": null,
+  "mentions": {
+   "people": [
+    "小林幸子",
+    "八代亜紀"
+   ],
+   "programs": [
+    "NHK紅白歌合戦"
+   ],
+   "songs": [
+    "yozakura-oshichi",
+    "mata-kimi-ni-koishiteru",
+    "buddha-no-you-ni"
+   ]
+  },
   "people": [
    "小林幸子",
    "NHK"
@@ -1150,7 +1208,17 @@
  {
   "date": "2023-07-15",
   "issue": "週刊FLASH 2023年7月25日・8月1日合併号",
-  "mentions": null,
+  "mentions": {
+   "people": [
+    "小林幸子"
+   ],
+   "programs": [],
+   "songs": [
+    "yozakura-oshichi",
+    "mata-kimi-ni-koishiteru",
+    "buddha-no-you-ni"
+   ]
+  },
   "people": [
    "声優",
    "デビュー",
@@ -1162,7 +1230,17 @@
  {
   "date": "2023-07-29",
   "issue": "週刊FLASH 2023年8月8日号",
-  "mentions": null,
+  "mentions": {
+   "people": [],
+   "programs": [
+    "NHK紅白歌合戦"
+   ],
+   "songs": [
+    "yozakura-oshichi",
+    "mata-kimi-ni-koishiteru",
+    "buddha-no-you-ni"
+   ]
+  },
   "people": [
    "相葉雅紀",
    "NHK紅白歌合戦",
@@ -1174,7 +1252,17 @@
  {
   "date": "2023-08-05",
   "issue": "週刊FLASH 2023年8月15日号",
-  "mentions": null,
+  "mentions": {
+   "people": [
+    "藤あや子"
+   ],
+   "programs": [],
+   "songs": [
+    "yozakura-oshichi",
+    "mata-kimi-ni-koishiteru",
+    "buddha-no-you-ni"
+   ]
+  },
   "people": [
    "橋田壽賀子",
    "藤あや子"
@@ -1185,7 +1273,18 @@
  {
   "date": "2023-08-12",
   "issue": "週刊FLASH 2023年8月22日・29日合併号",
-  "mentions": null,
+  "mentions": {
+   "people": [
+    "島倉千代子",
+    "藤あや子"
+   ],
+   "programs": [],
+   "songs": [
+    "yozakura-oshichi",
+    "mata-kimi-ni-koishiteru",
+    "buddha-no-you-ni"
+   ]
+  },
   "people": [
    "忌野清志郎",
    "本田美奈子"
@@ -3738,8 +3837,8 @@
    ]
   },
   "people": [
-   "NHK紅白歌合戦",
-   "災害"
+   "NHK",
+   "歌手"
   ],
   "title": "『坂本冬美のモゴモゴ紅白』第29回/「がんばろう東北」の思いで、ガガ様を口説き落としたNHKの “ウルトラE”",
   "url": "https://smart-flash.jp/entertainment/entertainment-news/389925/"
@@ -3762,8 +3861,7 @@
   },
   "people": [
    "本音",
-   "宝塚歌劇団",
-   "トーク"
+   "宝塚歌劇団"
   ],
   "title": "坂本冬美×一路真輝「私たち、怖いくらい似てる(笑)」...2人でドライブ中も “まるで漫才” トーク炸裂",
   "url": "https://smart-flash.jp/entertainment/entertainment-news/391814/"
@@ -3785,9 +3883,8 @@
    ]
   },
   "people": [
-   "演歌",
-   "宝塚",
-   "トーク"
+   "トーク",
+   "演歌"
   ],
   "title": "坂本冬美×一路真輝「内弟子生活8カ月」と「宝塚音楽学校の2年」下積み生活はどっちが大変だった?",
   "url": "https://smart-flash.jp/entertainment/entertainment-news/393110/"
@@ -3841,8 +3938,8 @@
    ]
   },
   "people": [
-   "エピソード",
-   "NHK紅白歌合戦"
+   "NHK紅白歌合戦",
+   "エピソード"
   ],
   "title": "『坂本冬美のモゴモゴ紅白』第31回/ほぼ同期の夏ちゃんは、“愛するダーリン” が見守るなかどんな気持ちで歌っていたのか",
   "url": "https://smart-flash.jp/entertainment/entertainment-news/397370/"
@@ -3867,7 +3964,8 @@
    ]
   },
   "people": [
-   "藤あや子",
+   "NHK紅白歌合戦",
+   "五代夏子",
    "エピソード"
   ],
   "title": "『坂本冬美のモゴモゴ紅白』第32回/想像と違ったももクロちゃんの衣装に動揺(?)して、二度めの “悪夢” が",
@@ -3977,8 +4075,8 @@
    ]
   },
   "people": [
-   "写真",
-   "歌手"
+   "歌手",
+   "お宝"
   ],
   "title": "『坂本冬美のモゴモゴ紅白』第36回/番組終了後に石川さゆりさんの音頭で北島三郎御大を囲んで、唯一無二の豪華 “お宝撮影会”",
   "url": "https://smart-flash.jp/entertainment/entertainment-news/406028/"
@@ -4000,9 +4098,9 @@
    ]
   },
   "people": [
-   "演歌歌手",
    "NHK紅白歌合戦",
-   "AI"
+   "AI",
+   "演歌歌手"
   ],
   "title": "『坂本冬美のモゴモゴ紅白』第37回/AIで甦った美空ひばりさんに感動して、わたしの新曲のMVにもAI技術を導入",
   "url": "https://smart-flash.jp/entertainment/entertainment-news/407737/"
@@ -4047,8 +4145,8 @@
    ]
   },
   "people": [
-   "NHK紅白歌合戦",
-   "エピソード"
+   "エピソード",
+   "NHK紅白歌合戦"
   ],
   "title": "『坂本冬美のモゴモゴ紅白』第39回/100人超のスタッフが歓喜！ “みんなで作り上げた『紅白』” という初めての感覚",
   "url": "https://smart-flash.jp/entertainment/entertainment-news/410661/"
@@ -4070,9 +4168,9 @@
    ]
   },
   "people": [
-   "NHK紅白歌合戦",
    "NHK",
-   "コラボ"
+   "NHK紅白歌合戦",
+   "覚悟"
   ],
   "title": "『坂本冬美のモゴモゴ紅白』第40回/坂本冬美『紅白』史上、最大級のピンチを救ってくれた “スカパラの阿部寛” 谷中敦さんのひと言",
   "url": "https://smart-flash.jp/entertainment/entertainment-news/412850/"
@@ -4097,8 +4195,9 @@
    ]
   },
   "people": [
-   "チャンス",
-   "リハーサル"
+   "出演",
+   "リハーサル",
+   "チャンス"
   ],
   "title": "『坂本冬美のモゴモゴ紅白』第41回/出演者の方に話しかける数少ないチャンスは「エンディングのリハーサル」",
   "url": "https://smart-flash.jp/entertainment/entertainment-news/415876/"
@@ -4123,8 +4222,8 @@
   },
   "people": [
    "中島みゆき",
-   "歌手",
-   "NHK紅白歌合戦"
+   "長渕剛",
+   "歌手"
   ],
   "title": "『坂本冬美のモゴモゴ紅白』第42回/初めてNHKホールの外から中継出演...34年ぶりに『能登はいらんかいね』を披露",
   "url": "https://smart-flash.jp/entertainment/entertainment-news/416966/"
@@ -4154,7 +4253,7 @@
    ]
   },
   "people": [
-   "M！LK",
+   "NHK紅白歌合戦",
    "放送"
   ],
   "title": "『坂本冬美のモゴモゴ紅白』最終回/とことんド派手に決めた “スペシャル王妃バージョン” で熱唱",
@@ -4180,8 +4279,9 @@
    ]
   },
   "people": [
+   "目黒蓮",
    "NHK紅白歌合戦",
-   "忌野清志郎"
+   "GACKT"
   ],
   "title": "『坂本冬美のカバーでモゴモゴ』第1回/GACKT『サクラ、散ル...』、演歌歌手のわたしが歌ったらおもしろい化学反応が起きるかも",
   "url": "https://smart-flash.jp/entertainment/entertainment-news/419570/"
@@ -4204,8 +4304,9 @@
    ]
   },
   "people": [
-   "トーク",
-   "感激"
+   "感激",
+   "アイナ・ジ・エンド",
+   "衝撃"
   ],
   "title": "アイナ・ジ・エンドが「内弟子」希望で坂本冬美も大喜び「その発想、もう最高！」【“魂の歌姫” と感激トーク】",
   "url": "https://smart-flash.jp/entertainment/entertainment-news/421642/"
@@ -4228,9 +4329,8 @@
    ]
   },
   "people": [
-   "トーク",
-   "アイナ・ジ・エンド",
-   "NHK紅白歌合戦"
+   "NHK紅白歌合戦",
+   "アイナ・ジ・エンド"
   ],
   "title": "アイナ・ジ・エンド「ステージに上る前の呪文」に坂本冬美が感心...「歌の色」「歌の余白」めぐって女子トーク",
   "url": "https://smart-flash.jp/entertainment/entertainment-news/422698/"
@@ -4260,8 +4360,8 @@
    ]
   },
   "people": [
-   "巨人",
-   "王貞治"
+   "野口五郎",
+   "巨人"
   ],
   "title": "『坂本冬美のカバーでモゴモゴ』第2回/石川さゆり『津軽海峡・冬景色』オリジナルとは違った世界観で歌うための“アレンジ”",
   "url": "https://smart-flash.jp/entertainment/entertainment-news/424506/"
@@ -4278,9 +4378,8 @@
    "songs": []
   },
   "people": [
-   "デビュー",
-   "中森明菜",
-   "レコーディング"
+   "レコーディング",
+   "中森明菜"
   ],
   "title": "『坂本冬美のカバーでモゴモゴ』第3回/中森明菜『難破船』圧倒的な悲壮感と情念に満ちた歌詞を熱唱後、スタジオはしばらく緊張感が",
   "url": "https://smart-flash.jp/entertainment/entertainment-news/425785/"
@@ -4301,7 +4400,6 @@
    ]
   },
   "people": [
-   "演歌",
    "石崎ひゅーい",
    "カバー"
   ],
@@ -4345,9 +4443,8 @@
    ]
   },
   "people": [
-   "忌野清志郎",
    "セーラー服",
-   "三山ひろし"
+   "忌野清志郎"
   ],
   "title": "『坂本冬美 カバーでモゴモゴ』第7回/ジミ・ヘンドリックス『パープル・ヘイズ』合いの手を数えながら歌っているのに、頭の中がパニックに",
   "url": "https://smart-flash.jp/entertainment/entertainment-news/432555/"
@@ -4365,7 +4462,7 @@
    ]
   },
   "people": [
-   "ゴールデンボンバー",
+   "CM",
    "カバー"
   ],
   "title": "『坂本冬美 カバーでモゴモゴ』第8回/ゴールデンボンバー『片想いでいい』この歌にトライする際は、自分の音域に合わせてキーを調整してから臨むべし！",
@@ -4390,7 +4487,8 @@
   },
   "people": [
    "カラオケ",
-   "メッセージ"
+   "メッセージ",
+   "桑田佳祐"
   ],
   "title": "『坂本冬美 カバーでモゴモゴ』第9回/サザンオールスターズ『Oh！クラウディア』カラオケで必ず熱唱していたという弟の “天国からのメッセージ” に背中を押され",
   "url": "https://smart-flash.jp/entertainment/entertainment-news/436379/"
@@ -4414,7 +4512,7 @@
   },
   "people": [
    "女優",
-   "驚愕"
+   "レジェンド"
   ],
   "title": "大竹しのぶ「台詞は写真のように覚えられる」レジェンド女優が明かした “憑依型演技” の秘密に坂本冬美も驚愕「やっぱり “天才” です！」",
   "url": "https://smart-flash.jp/entertainment/entertainment-news/438578/"
@@ -4435,11 +4533,33 @@
    ]
   },
   "people": [
-   "演歌歌手",
    "対談",
    "俳優"
   ],
   "title": "大竹しのぶが吐露「何十年も行かないジムにお金を払い続けて...」坂本冬美に明かしたお茶目な“ズボラ素顔“と孫愛",
   "url": "https://smart-flash.jp/entertainment/entertainment-news/439644/"
+ },
+ {
+  "date": "2026-12-05",
+  "issue": "週刊FLASH 2026年12月15日・22日・29日合併号",
+  "mentions": {
+   "people": [
+    "堀内孝雄",
+    "中森明菜"
+   ],
+   "programs": [],
+   "songs": [
+    "yozakura-oshichi",
+    "mata-kimi-ni-koishiteru",
+    "buddha-no-you-ni"
+   ]
+  },
+  "people": [
+   "カバー",
+   "CM",
+   "緊張"
+  ],
+  "title": "『坂本冬美 カバーでモゴモゴ』第10回/世良公則＆ツイスト『銃爪』 初のCMソングの抜擢でド緊張...！",
+  "url": "https://smart-flash.jp/entertainment/entertainment-news/441433/"
  }
 ]
