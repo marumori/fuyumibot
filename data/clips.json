@@ -7188,14 +7188,14 @@
  {
   "broadcast_date": "2024-02-11",
   "date_source": "post_time",
-  "hidden": false,
+  "hidden": true,
   "id": "2024-02-11-talk-8fa319",
   "performers": [],
   "program": null,
   "songs": [],
   "sources": [
    {
-    "alive": true,
+    "alive": false,
     "has_video": true,
     "id": "1756658962181853248",
     "platform": "x",
@@ -7203,7 +7203,9 @@
     "url": "https://x.com/jounotakeuchi/status/1756658962181853248"
    }
   ],
-  "tags": [],
+  "tags": [
+   "auto_hidden"
+  ],
   "title_raw": "（無曲名） 20240211",
   "verified": null
  },
@@ -11119,7 +11121,7 @@
   "songs": [],
   "sources": [
    {
-    "alive": true,
+    "alive": false,
     "has_video": false,
     "id": "1900236820908302568",
     "platform": "x",
@@ -13537,7 +13539,7 @@
  {
   "broadcast_date": "2025-12-31",
   "date_source": "title",
-  "hidden": false,
+  "hidden": true,
   "id": "2025-12-31-mata-kimi-ni-koishiteru-daabb9",
   "performers": [
    "坂本冬美"
@@ -13548,7 +13550,7 @@
   ],
   "sources": [
    {
-    "alive": true,
+    "alive": false,
     "has_video": true,
     "id": "2006377515057864742",
     "platform": "x",
@@ -13564,7 +13566,9 @@
     "url": "https://x.com/jounotakeuchi/status/2006378587373637632"
    }
   ],
-  "tags": [],
+  "tags": [
+   "auto_hidden"
+  ],
   "title_raw": "[第58回年忘れ] また君に恋してる 坂本冬美 20251231",
   "verified": {
    "broadcaster": "テレビ東京",
