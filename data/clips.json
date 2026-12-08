@@ -18217,5 +18217,49 @@
   "tags": [],
   "title_raw": "ひらり 坂本冬美 20261116",
   "verified": null
+ },
+ {
+  "broadcast_date": "2026-12-05",
+  "date_source": "title",
+  "hidden": false,
+  "id": "2026-12-05-talk-2a5161",
+  "performers": [],
+  "program": null,
+  "songs": [],
+  "sources": [
+   {
+    "alive": true,
+    "has_video": true,
+    "id": "BV1jMCVz4ECe",
+    "platform": "bilibili",
+    "uploaded_at": "2026-12-06T17:29:06Z",
+    "url": "https://www.bilibili.com/video/BV1jMCVz4ECe"
+   }
+  ],
+  "tags": [],
+  "title_raw": "4K 人生歌 坂本冬美40演唱會 20261205",
+  "verified": null
+ },
+ {
+  "broadcast_date": "2026-12-06",
+  "date_source": "title",
+  "hidden": false,
+  "id": "2026-12-06-talk-b6ae19",
+  "performers": [],
+  "program": "冬美",
+  "songs": [],
+  "sources": [
+   {
+    "alive": true,
+    "has_video": true,
+    "id": "BV12NCGzzEra",
+    "platform": "bilibili",
+    "uploaded_at": "2026-12-06T18:24:14Z",
+    "url": "https://www.bilibili.com/video/BV12NCGzzEra"
+   }
+  ],
+  "tags": [],
+  "title_raw": "[冬美] 家族で選ぶにっぽんの歌1997 重播20261206",
+  "verified": null
  }
 ]
