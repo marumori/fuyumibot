@@ -18222,6 +18222,240 @@
   "broadcast_date": "2026-12-05",
   "date_source": "title",
   "hidden": false,
+  "id": "2026-12-05-buddha-no-you-ni-3be83d",
+  "performers": [
+   "坂本冬美"
+  ],
+  "program": null,
+  "songs": [
+   "buddha-no-you-ni"
+  ],
+  "sources": [
+   {
+    "alive": true,
+    "has_video": true,
+    "id": "mMHMGjmtp2g",
+    "platform": "youtube",
+    "uploaded_at": "2026-12-08T10:21:32Z",
+    "url": "https://www.youtube.com/watch?v=mMHMGjmtp2g"
+   }
+  ],
+  "tags": [],
+  "title_raw": "ブッダのように私は死んだ　坂本冬美　20261205",
+  "verified": null
+ },
+ {
+  "broadcast_date": "2026-12-05",
+  "date_source": "title",
+  "hidden": false,
+  "id": "2026-12-05-ganpeki-no-haha-287fcf",
+  "performers": [
+   "坂本冬美"
+  ],
+  "program": null,
+  "songs": [
+   "ganpeki-no-haha"
+  ],
+  "sources": [
+   {
+    "alive": true,
+    "has_video": true,
+    "id": "BV1hECFzGE8m",
+    "platform": "bilibili",
+    "uploaded_at": "2026-12-08T12:10:27Z",
+    "url": "https://www.bilibili.com/video/BV1hECFzGE8m"
+   }
+  ],
+  "tags": [
+   "歌謡浪曲"
+  ],
+  "title_raw": "歌謡浪曲 岸壁の母　坂本冬美　20261205",
+  "verified": null
+ },
+ {
+  "broadcast_date": "2026-12-05",
+  "date_source": "title",
+  "hidden": false,
+  "id": "2026-12-05-hirari-a7e4ec",
+  "performers": [
+   "坂本冬美"
+  ],
+  "program": null,
+  "songs": [
+   "hirari"
+  ],
+  "sources": [
+   {
+    "alive": true,
+    "has_video": true,
+    "id": "5qD0EgHqraU",
+    "platform": "youtube",
+    "uploaded_at": "2026-12-08T10:48:26Z",
+    "url": "https://www.youtube.com/watch?v=5qD0EgHqraU"
+   }
+  ],
+  "tags": [],
+  "title_raw": "ひらり　坂本冬美　20261205",
+  "verified": null
+ },
+ {
+  "broadcast_date": "2026-12-05",
+  "date_source": "title",
+  "hidden": false,
+  "id": "2026-12-05-iwaizake-ae8aad",
+  "performers": [
+   "坂本冬美"
+  ],
+  "program": null,
+  "songs": [
+   "iwaizake"
+  ],
+  "sources": [
+   {
+    "alive": true,
+    "has_video": true,
+    "id": "BV1GRCFzmECA",
+    "platform": "bilibili",
+    "uploaded_at": "2026-12-08T11:41:49Z",
+    "url": "https://www.bilibili.com/video/BV1GRCFzmECA"
+   }
+  ],
+  "tags": [],
+  "title_raw": "祝い酒　坂本冬美　20261205",
+  "verified": null
+ },
+ {
+  "broadcast_date": "2026-12-05",
+  "date_source": "title",
+  "hidden": false,
+  "id": "2026-12-05-kamome-no-machi-dd74e5",
+  "performers": [],
+  "program": null,
+  "songs": [
+   "kamome-no-machi"
+  ],
+  "sources": [
+   {
+    "alive": true,
+    "has_video": true,
+    "id": "twxhHMuPv_0",
+    "platform": "youtube",
+    "uploaded_at": "2026-12-08T10:50:11Z",
+    "url": "https://www.youtube.com/watch?v=twxhHMuPv_0"
+   }
+  ],
+  "tags": [],
+  "title_raw": "かもめの街　坂本冬美　 /wバンドネオン　早川純　20261205",
+  "verified": null
+ },
+ {
+  "broadcast_date": "2026-12-05",
+  "date_source": "title",
+  "hidden": false,
+  "id": "2026-12-05-kaze-ni-tatsu-8ea899",
+  "performers": [
+   "坂本冬美"
+  ],
+  "program": null,
+  "songs": [
+   "kaze-ni-tatsu"
+  ],
+  "sources": [
+   {
+    "alive": true,
+    "has_video": true,
+    "id": "BV1DoCFzjE9J",
+    "platform": "bilibili",
+    "uploaded_at": "2026-12-08T11:38:36Z",
+    "url": "https://www.bilibili.com/video/BV1DoCFzjE9J"
+   }
+  ],
+  "tags": [],
+  "title_raw": "風に立つ　坂本冬美　20261205",
+  "verified": null
+ },
+ {
+  "broadcast_date": "2026-12-05",
+  "date_source": "title",
+  "hidden": false,
+  "id": "2026-12-05-mata-kimi-ni-koishiteru-3b417d",
+  "performers": [
+   "坂本冬美"
+  ],
+  "program": null,
+  "songs": [
+   "mata-kimi-ni-koishiteru"
+  ],
+  "sources": [
+   {
+    "alive": true,
+    "has_video": true,
+    "id": "lvn44AfZnE4",
+    "platform": "youtube",
+    "uploaded_at": "2026-12-08T10:09:00Z",
+    "url": "https://www.youtube.com/watch?v=lvn44AfZnE4"
+   }
+  ],
+  "tags": [],
+  "title_raw": "また君に恋してる　坂本冬美　20261205",
+  "verified": null
+ },
+ {
+  "broadcast_date": "2026-12-05",
+  "date_source": "title",
+  "hidden": false,
+  "id": "2026-12-05-otoko-no-himatsuri-2fc556",
+  "performers": [
+   "坂本冬美"
+  ],
+  "program": null,
+  "songs": [
+   "otoko-no-himatsuri"
+  ],
+  "sources": [
+   {
+    "alive": true,
+    "has_video": true,
+    "id": "BV1VQCFzSEG7",
+    "platform": "bilibili",
+    "uploaded_at": "2026-12-08T11:36:21Z",
+    "url": "https://www.bilibili.com/video/BV1VQCFzSEG7"
+   }
+  ],
+  "tags": [],
+  "title_raw": "男の火祭り　坂本冬美　20261205",
+  "verified": null
+ },
+ {
+  "broadcast_date": "2026-12-05",
+  "date_source": "title",
+  "hidden": false,
+  "id": "2026-12-05-shiawase-toiro-40ee20",
+  "performers": [
+   "坂本冬美"
+  ],
+  "program": null,
+  "songs": [
+   "shiawase-toiro"
+  ],
+  "sources": [
+   {
+    "alive": true,
+    "has_video": true,
+    "id": "uDKEd7yu4wE",
+    "platform": "youtube",
+    "uploaded_at": "2026-12-08T10:26:14Z",
+    "url": "https://www.youtube.com/watch?v=uDKEd7yu4wE"
+   }
+  ],
+  "tags": [],
+  "title_raw": "しあわせ十色　坂本冬美　20261205",
+  "verified": null
+ },
+ {
+  "broadcast_date": "2026-12-05",
+  "date_source": "title",
+  "hidden": false,
   "id": "2026-12-05-talk-2a5161",
   "performers": [],
   "program": null,
@@ -18238,6 +18472,154 @@
   ],
   "tags": [],
   "title_raw": "4K 人生歌 坂本冬美40演唱會 20261205",
+  "verified": null
+ },
+ {
+  "broadcast_date": "2026-12-05",
+  "date_source": "title",
+  "hidden": false,
+  "id": "2026-12-05-talk-5d810e",
+  "performers": [
+   "坂本冬美"
+  ],
+  "program": null,
+  "songs": [],
+  "sources": [
+   {
+    "alive": true,
+    "has_video": true,
+    "id": "xb-cJ9Vn5Sg",
+    "platform": "youtube",
+    "uploaded_at": "2026-12-08T10:50:54Z",
+    "url": "https://www.youtube.com/watch?v=xb-cJ9Vn5Sg"
+   }
+  ],
+  "tags": [],
+  "title_raw": "舟唄　坂本冬美　20261205",
+  "verified": null
+ },
+ {
+  "broadcast_date": "2026-12-05",
+  "date_source": "title",
+  "hidden": false,
+  "id": "2026-12-05-talk-9d0449",
+  "performers": [
+   "坂本冬美"
+  ],
+  "program": null,
+  "songs": [],
+  "sources": [
+   {
+    "alive": true,
+    "has_video": true,
+    "id": "7saC1q98P6w",
+    "platform": "youtube",
+    "uploaded_at": "2026-12-08T10:02:37Z",
+    "url": "https://www.youtube.com/watch?v=7saC1q98P6w"
+   }
+  ],
+  "tags": [],
+  "title_raw": "糸　坂本冬美　20261205",
+  "verified": null
+ },
+ {
+  "broadcast_date": "2026-12-05",
+  "date_source": "title",
+  "hidden": false,
+  "id": "2026-12-05-talk-c6bd88",
+  "performers": [
+   "大塚宝"
+  ],
+  "program": null,
+  "songs": [],
+  "sources": [
+   {
+    "alive": true,
+    "has_video": true,
+    "id": "_2pzRDPToEI",
+    "platform": "youtube",
+    "uploaded_at": "2026-12-08T11:39:06Z",
+    "url": "https://www.youtube.com/watch?v=_2pzRDPToEI"
+   }
+  ],
+  "tags": [],
+  "title_raw": "あばれ太鼓〜無法一代入り〜　坂本冬美　/w和太鼓　大塚宝　20261205",
+  "verified": null
+ },
+ {
+  "broadcast_date": "2026-12-05",
+  "date_source": "title",
+  "hidden": false,
+  "id": "2026-12-05-talk-ce6461",
+  "performers": [
+   "坂本冬美"
+  ],
+  "program": null,
+  "songs": [],
+  "sources": [
+   {
+    "alive": true,
+    "has_video": true,
+    "id": "XkDYoNsVzck",
+    "platform": "youtube",
+    "uploaded_at": "2026-12-08T10:36:34Z",
+    "url": "https://www.youtube.com/watch?v=XkDYoNsVzck"
+   }
+  ],
+  "tags": [],
+  "title_raw": "津軽海峡•冬景色　坂本冬美　20261205",
+  "verified": null
+ },
+ {
+  "broadcast_date": "2026-12-05",
+  "date_source": "title",
+  "hidden": false,
+  "id": "2026-12-05-tooi-mukashi-no-koi-no-uta-2db1eb",
+  "performers": [
+   "坂本冬美"
+  ],
+  "program": null,
+  "songs": [
+   "tooi-mukashi-no-koi-no-uta"
+  ],
+  "sources": [
+   {
+    "alive": true,
+    "has_video": true,
+    "id": "k9bc689lrOs",
+    "platform": "youtube",
+    "uploaded_at": "2026-12-08T10:55:29Z",
+    "url": "https://www.youtube.com/watch?v=k9bc689lrOs"
+   }
+  ],
+  "tags": [],
+  "title_raw": "遠い昔の恋の歌　坂本冬美　20261205",
+  "verified": null
+ },
+ {
+  "broadcast_date": "2026-12-05",
+  "date_source": "title",
+  "hidden": false,
+  "id": "2026-12-05-tsugaru-kaikyo-f00dd8",
+  "performers": [
+   "坂本冬美"
+  ],
+  "program": null,
+  "songs": [
+   "tsugaru-kaikyo"
+  ],
+  "sources": [
+   {
+    "alive": true,
+    "has_video": true,
+    "id": "BV151C8zKEKE",
+    "platform": "bilibili",
+    "uploaded_at": "2026-12-08T21:15:42Z",
+    "url": "https://www.bilibili.com/video/BV151C8zKEKE"
+   }
+  ],
+  "tags": [],
+  "title_raw": "津軽海峡・冬景色　坂本冬美　20261205",
   "verified": null
  },
  {
