@@ -18264,12 +18264,46 @@
     "platform": "bilibili",
     "uploaded_at": "2026-12-08T12:10:27Z",
     "url": "https://www.bilibili.com/video/BV1hECFzGE8m"
+   },
+   {
+    "alive": true,
+    "has_video": true,
+    "id": "m3MwUXcHZXw",
+    "platform": "youtube",
+    "uploaded_at": "2026-12-09T20:22:49Z",
+    "url": "https://www.youtube.com/watch?v=m3MwUXcHZXw"
    }
   ],
   "tags": [
    "歌謡浪曲"
   ],
   "title_raw": "歌謡浪曲 岸壁の母　坂本冬美　20261205",
+  "verified": null
+ },
+ {
+  "broadcast_date": "2026-12-05",
+  "date_source": "title",
+  "hidden": false,
+  "id": "2026-12-05-hi-no-kuni-no-onna-ea69d4",
+  "performers": [
+   "坂本冬美"
+  ],
+  "program": null,
+  "songs": [
+   "hi-no-kuni-no-onna"
+  ],
+  "sources": [
+   {
+    "alive": true,
+    "has_video": true,
+    "id": "fWlB5XCJy-k",
+    "platform": "youtube",
+    "uploaded_at": "2026-12-09T20:12:14Z",
+    "url": "https://www.youtube.com/watch?v=fWlB5XCJy-k"
+   }
+  ],
+  "tags": [],
+  "title_raw": "火の国の女　坂本冬美　20261205",
   "verified": null
  },
  {
@@ -18318,6 +18352,14 @@
     "platform": "bilibili",
     "uploaded_at": "2026-12-08T11:41:49Z",
     "url": "https://www.bilibili.com/video/BV1GRCFzmECA"
+   },
+   {
+    "alive": true,
+    "has_video": true,
+    "id": "Ltk9PJcUl-8",
+    "platform": "youtube",
+    "uploaded_at": "2026-12-09T20:13:39Z",
+    "url": "https://www.youtube.com/watch?v=Ltk9PJcUl-8"
    }
   ],
   "tags": [],
@@ -18368,6 +18410,14 @@
     "platform": "bilibili",
     "uploaded_at": "2026-12-08T11:38:36Z",
     "url": "https://www.bilibili.com/video/BV1DoCFzjE9J"
+   },
+   {
+    "alive": true,
+    "has_video": true,
+    "id": "5nCqbT2WKHI",
+    "platform": "youtube",
+    "uploaded_at": "2026-12-09T20:18:12Z",
+    "url": "https://www.youtube.com/watch?v=5nCqbT2WKHI"
    }
   ],
   "tags": [],
@@ -18404,6 +18454,32 @@
   "broadcast_date": "2026-12-05",
   "date_source": "title",
   "hidden": false,
+  "id": "2026-12-05-noto-wa-iirankaine-8b7a61",
+  "performers": [
+   "坂本冬美"
+  ],
+  "program": null,
+  "songs": [
+   "noto-wa-iirankaine"
+  ],
+  "sources": [
+   {
+    "alive": true,
+    "has_video": true,
+    "id": "pfrLJeGN6Aw",
+    "platform": "youtube",
+    "uploaded_at": "2026-12-09T20:13:41Z",
+    "url": "https://www.youtube.com/watch?v=pfrLJeGN6Aw"
+   }
+  ],
+  "tags": [],
+  "title_raw": "能登はいらんかいね　坂本冬美　20261205",
+  "verified": null
+ },
+ {
+  "broadcast_date": "2026-12-05",
+  "date_source": "title",
+  "hidden": false,
   "id": "2026-12-05-otoko-no-himatsuri-2fc556",
   "performers": [
    "坂本冬美"
@@ -18420,10 +18496,70 @@
     "platform": "bilibili",
     "uploaded_at": "2026-12-08T11:36:21Z",
     "url": "https://www.bilibili.com/video/BV1VQCFzSEG7"
+   },
+   {
+    "alive": true,
+    "has_video": true,
+    "id": "hYdU2WoS6Tc",
+    "platform": "youtube",
+    "uploaded_at": "2026-12-09T20:16:33Z",
+    "url": "https://www.youtube.com/watch?v=hYdU2WoS6Tc"
    }
   ],
   "tags": [],
   "title_raw": "男の火祭り　坂本冬美　20261205",
+  "verified": null
+ },
+ {
+  "broadcast_date": "2026-12-05",
+  "date_source": "title",
+  "hidden": false,
+  "id": "2026-12-05-otoko-no-jowa-bf89d3",
+  "performers": [
+   "坂本冬美"
+  ],
+  "program": null,
+  "songs": [
+   "otoko-no-jowa"
+  ],
+  "sources": [
+   {
+    "alive": true,
+    "has_video": true,
+    "id": "yTpOqLomVpo",
+    "platform": "youtube",
+    "uploaded_at": "2026-12-09T20:24:05Z",
+    "url": "https://www.youtube.com/watch?v=yTpOqLomVpo"
+   }
+  ],
+  "tags": [],
+  "title_raw": "男の情話　坂本冬美　20261205",
+  "verified": null
+ },
+ {
+  "broadcast_date": "2026-12-05",
+  "date_source": "title",
+  "hidden": false,
+  "id": "2026-12-05-rashomon-40d01e",
+  "performers": [
+   "坂本冬美"
+  ],
+  "program": null,
+  "songs": [
+   "rashomon"
+  ],
+  "sources": [
+   {
+    "alive": true,
+    "has_video": true,
+    "id": "H97eco_eIlM",
+    "platform": "youtube",
+    "uploaded_at": "2026-12-09T20:15:31Z",
+    "url": "https://www.youtube.com/watch?v=H97eco_eIlM"
+   }
+  ],
+  "tags": [],
+  "title_raw": "羅生門　坂本冬美　20261205",
   "verified": null
  },
  {
@@ -18620,6 +18756,32 @@
   ],
   "tags": [],
   "title_raw": "津軽海峡・冬景色　坂本冬美　20261205",
+  "verified": null
+ },
+ {
+  "broadcast_date": "2026-12-05",
+  "date_source": "title",
+  "hidden": false,
+  "id": "2026-12-05-yozakura-oshichi-2f72a0",
+  "performers": [
+   "坂本冬美"
+  ],
+  "program": null,
+  "songs": [
+   "yozakura-oshichi"
+  ],
+  "sources": [
+   {
+    "alive": true,
+    "has_video": true,
+    "id": "3TUwoA9e6-I",
+    "platform": "youtube",
+    "uploaded_at": "2026-12-09T20:15:58Z",
+    "url": "https://www.youtube.com/watch?v=3TUwoA9e6-I"
+   }
+  ],
+  "tags": [],
+  "title_raw": "夜桜お七　坂本冬美　20261205",
   "verified": null
  },
  {

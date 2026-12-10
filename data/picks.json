@@ -166,12 +166,23 @@
  },
  {
   "clip_ids": [
-   "2026-12-05-talk-ce6461",
-   "2026-12-05-talk-5d810e",
    "2026-12-05-talk-9d0449",
-   "2026-12-05-buddha-no-you-ni-3be83d"
+   "2026-12-05-talk-5d810e",
+   "2026-12-05-yozakura-oshichi-2f72a0",
+   "2026-12-05-hi-no-kuni-no-onna-ea69d4"
   ],
   "date": "2026-12-10",
+  "reason": "いろいろな年の冬美さん",
+  "theme_title": "冬美、歌がある"
+ },
+ {
+  "clip_ids": [
+   "2026-12-05-noto-wa-iirankaine-8b7a61",
+   "2026-12-05-otoko-no-himatsuri-2fc556",
+   "2026-12-05-ganpeki-no-haha-287fcf",
+   "2026-12-05-kaze-ni-tatsu-8ea899"
+  ],
+  "date": "2026-12-11",
   "reason": "いろいろな年の冬美さん",
   "theme_title": "冬美、歌がある"
  }
