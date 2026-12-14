@@ -21136,6 +21136,30 @@
   "time": "7:00〜7:54"
  },
  {
+  "broadcaster": "BSテレ東",
+  "date": "2026-12-18",
+  "kind": "TV",
+  "note": "",
+  "program": "徳光和夫の名曲にっぽん",
+  "time": "19:00〜19:54"
+ },
+ {
+  "broadcaster": "BS朝日",
+  "date": "2026-12-19",
+  "kind": "TV",
+  "note": "VTR",
+  "program": "人生、歌がある",
+  "time": "19:00〜20:54"
+ },
+ {
+  "broadcaster": "NHK BS",
+  "date": "2026-12-19",
+  "kind": "TV",
+  "note": "",
+  "program": "演歌フェス2026",
+  "time": "18:00〜21:00"
+ },
+ {
   "broadcaster": "BS-TBS",
   "date": "2026-12-21",
   "kind": "TV",
