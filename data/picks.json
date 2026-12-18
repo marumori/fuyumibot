@@ -272,5 +272,16 @@
   "date": "2026-12-19",
   "reason": "今日 18:00〜21:00 NHK BS「演歌フェス2026」に出演",
   "theme_title": "今夜の放送の前に"
+ },
+ {
+  "clip_ids": [
+   "2024-01-16-saikai-sakaba-56330b",
+   "2026-03-21-yozakura-oshichi-cbf66b",
+   "2025-12-31-yozakura-oshichi-1adb25",
+   "2022-11-24-yozakura-oshichi-22ca83"
+  ],
+  "date": "2026-12-20",
+  "reason": "冬美さんが便りで触れた曲",
+  "theme_title": "冬美さんが便りで触れた曲"
  }
 ]

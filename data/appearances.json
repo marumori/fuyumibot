@@ -21144,6 +21144,14 @@
   "time": "19:00〜19:54"
  },
  {
+  "broadcaster": "NHKラジオ",
+  "date": "2026-12-18",
+  "kind": "ラジオ",
+  "note": "生放送",
+  "program": "まんまる",
+  "time": "12:40"
+ },
+ {
   "broadcaster": "BS朝日",
   "date": "2026-12-19",
   "kind": "TV",
@@ -21166,6 +21174,14 @@
   "note": "VTR",
   "program": "おはよう！僕らの名曲ショー",
   "time": "7:00〜7:54"
+ },
+ {
+  "broadcaster": "BSテレ東",
+  "date": "2026-12-25",
+  "kind": "TV",
+  "note": "再放送",
+  "program": "BS演歌の花道",
+  "time": "21:00〜21:54"
  },
  {
   "broadcaster": "BS-TBS",
@@ -21198,6 +21214,30 @@
   "note": "",
   "program": "第77回NHK紅白歌合戦",
   "time": "19:20〜23:45"
+ },
+ {
+  "broadcaster": "ABCテレビ・テレビ朝日",
+  "date": "2027-01-01",
+  "kind": "TV",
+  "note": "",
+  "program": "芸能人格付けチェック！2027お正月スペシャル",
+  "time": "17:00〜21:00"
+ },
+ {
+  "broadcaster": "BS朝日",
+  "date": "2027-01-09",
+  "kind": "TV",
+  "note": "",
+  "program": "人生、歌がある",
+  "time": "19:00〜20:54"
+ },
+ {
+  "broadcaster": "CS放送 TBSチャンネル2",
+  "date": "2027-01-10",
+  "kind": "TV",
+  "note": "",
+  "program": "風がはこんできたもの〜音楽の原風景〜第2夜",
+  "time": "22:00〜22:30"
  },
  {
   "broadcaster": "BS朝日",
