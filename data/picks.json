@@ -393,5 +393,16 @@
   "date": "2026-12-30",
   "reason": "珍しい映像",
   "theme_title": "珍しい映像"
+ },
+ {
+  "clip_ids": [
+   "2024-02-28-mata-kimi-ni-koishiteru-d16dde",
+   "2026-03-21-mata-kimi-ni-koishiteru-d4bb5f",
+   "2022-05-23-noto-wa-iirankaine-8f9a2c",
+   "2025-12-31-hana-wa-saku-e34861"
+  ],
+  "date": "2026-12-31",
+  "reason": "紅白・年忘れの季節",
+  "theme_title": "大みそかのうた"
  }
 ]
