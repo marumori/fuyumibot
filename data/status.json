@@ -46,59 +46,59 @@
  },
  "sources": {
   "bilibili": {
-   "consecutive_failures": 0,
-   "last_error": "2026-12-29 11:44 SourceError: bilibili http 412",
+   "consecutive_failures": 1,
+   "last_error": "2026-12-31 09:51 SourceError: bilibili http 412",
    "last_ok": "2026-12-30 10:08"
   },
   "fc_bk_tv": {
-   "consecutive_failures": 2,
-   "last_error": "2026-12-30 10:08 SourceError: TV backnumber page has no entries (page changed?)",
+   "consecutive_failures": 3,
+   "last_error": "2026-12-31 09:51 SourceError: TV backnumber page has no entries (page changed?)",
    "last_ok": "2026-12-28 08:26"
   },
   "fc_letters": {
-   "consecutive_failures": 2,
-   "last_error": "2026-12-30 10:08 ValueError: 件数が急に減少しました (26→0)",
+   "consecutive_failures": 3,
+   "last_error": "2026-12-31 09:51 ValueError: 件数が急に減少しました (26→0)",
    "last_ok": "2026-12-28 08:26"
   },
   "fc_schedule": {
-   "consecutive_failures": 2,
-   "last_error": "2026-12-30 10:08 SourceError: schedule page has no entries (page changed?)",
+   "consecutive_failures": 3,
+   "last_error": "2026-12-31 09:51 SourceError: schedule page has no entries (page changed?)",
    "last_ok": "2026-12-28 08:26"
   },
   "flash": {
    "consecutive_failures": 0,
    "last_error": null,
-   "last_ok": "2026-12-30 10:08"
+   "last_ok": "2026-12-31 09:51"
   },
   "forum": {
    "consecutive_failures": 0,
    "last_error": null,
-   "last_ok": "2026-12-30 10:08"
+   "last_ok": "2026-12-31 09:51"
   },
   "sheet_add": {
    "consecutive_failures": 0,
    "last_error": null,
-   "last_ok": "2026-12-30 10:08"
+   "last_ok": "2026-12-31 09:51"
   },
   "sheet_links": {
    "consecutive_failures": 0,
    "last_error": null,
-   "last_ok": "2026-12-30 10:08"
+   "last_ok": "2026-12-31 09:51"
   },
   "sheet_pick": {
    "consecutive_failures": 0,
    "last_error": null,
-   "last_ok": "2026-12-30 10:09"
+   "last_ok": "2026-12-31 09:52"
   },
   "sheet_review": {
    "consecutive_failures": 0,
    "last_error": null,
-   "last_ok": "2026-12-30 10:08"
+   "last_ok": "2026-12-31 09:51"
   },
   "youtube": {
    "consecutive_failures": 0,
    "last_error": null,
-   "last_ok": "2026-12-30 10:08"
+   "last_ok": "2026-12-31 09:51"
   }
  }
 }

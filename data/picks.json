@@ -404,5 +404,15 @@
   "date": "2026-12-31",
   "reason": "紅白・年忘れの季節",
   "theme_title": "大みそかのうた"
+ },
+ {
+  "clip_ids": [
+   "2024-12-31-noto-wa-iirankaine-452aa6",
+   "2026-03-21-noto-wa-iirankaine-0e3ed6",
+   "2026-05-10-shiawase-toiro-0be928"
+  ],
+  "date": "2027-01-01",
+  "reason": "お正月",
+  "theme_title": "新しい年に"
  }
 ]
