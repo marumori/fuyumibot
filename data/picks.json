@@ -414,5 +414,16 @@
   "date": "2027-01-01",
   "reason": "お正月",
   "theme_title": "新しい年に"
+ },
+ {
+  "clip_ids": [
+   "2000-09-12-izakaya-2b8445",
+   "1995-04-30-meoto-zenzai-802032",
+   "2004-05-25-kimagure-dochu-c3115e",
+   "2004-01-13-ranman-hanazukushi-ee52d6"
+  ],
+  "date": "2027-01-02",
+  "reason": "珍しい映像",
+  "theme_title": "珍しい映像"
  }
 ]
